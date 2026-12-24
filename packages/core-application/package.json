@@ -1,0 +1,18 @@
+{
+  "cig_pos_copyright": "LICENCIA PROPIETARIA Y CONFIDENCIAL — CIG POS | Titular: © 2026 Emmanuel Caballero De La Rosa (Tijuana, Baja California, México) | Contacto: caballeroemmanuel966@gmail.com · emmanuel@emmanuel-mx.com | PROHIBIDO copiar, modificar, distribuir o realizar ingeniería inversa sin autorización escrita del titular. Ver LICENSE.md.",
+  "name": "@cig-pos/core-application",
+  "version": "0.0.1",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md AND NOTICE",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.1",
+    "@cig-pos/shared-i18n": "0.0.1",
+    "@cig-pos/core-domain": "0.0.1"
+  }
+}

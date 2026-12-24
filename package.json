@@ -1,0 +1,46 @@
+{
+  "cig_pos_copyright": "LICENCIA PROPIETARIA Y CONFIDENCIAL — CIG POS | Titular: © 2026 Emmanuel Caballero De La Rosa (Tijuana, Baja California, México) | Contacto: caballeroemmanuel966@gmail.com · emmanuel@emmanuel-mx.com | PROHIBIDO copiar, modificar, distribuir o realizar ingeniería inversa sin autorización escrita del titular. Ver LICENSE.md.",
+  "name": "cig-pos",
+  "version": "0.0.1-dev",
+  "private": true,
+  "description": "CIG POS — Sistema de punto de venta multitienda, multicaja, multiubicación y multimoneda. Arquitectura hexagonal, TypeScript estricto, PostgreSQL.",
+  "license": "SEE LICENSE IN LICENSE.md AND NOTICE",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:headers": "vitest run tests/legal-header.spec.ts",
+    "check:headers": "node scripts/check-headers.mjs",
+    "db:migrate": "node scripts/db-migrate.mjs",
+    "db:migrate:status": "node scripts/db-migrate.mjs --status",
+    "api:start": "node apps/api/dist/main.js",
+    "verify:all": "npm run check:headers && npm run typecheck && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/pg": "^8.23.1",
+    "@vitest/coverage-v8": "^2.1.8",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "@fastify/helmet": "^12.0.1",
+    "@fastify/rate-limit": "^10.2.1",
+    "@fastify/sensible": "^6.0.3",
+    "decimal.js": "^10.4.3",
+    "fastify": "^5.2.0",
+    "kysely": "^0.27.4",
+    "pg": "^8.13.1",
+    "pino": "^9.6.0",
+    "zod": "^3.24.1"
+  }
+}

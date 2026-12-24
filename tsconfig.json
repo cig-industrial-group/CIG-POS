@@ -1,0 +1,38 @@
+{
+  "cig_pos_copyright": "LICENCIA PROPIETARIA Y CONFIDENCIAL — CIG POS | Titular: © 2026 Emmanuel Caballero De La Rosa (Tijuana, Baja California, México) | Contacto: caballeroemmanuel966@gmail.com · emmanuel@emmanuel-mx.com | PROHIBIDO copiar, modificar, distribuir o realizar ingeniería inversa sin autorización escrita del titular. Ver LICENSE.md.",
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "forceConsistentCasingInFileNames": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@cig-pos/core-domain": ["packages/core-domain/src/index.ts"],
+      "@cig-pos/core-application": ["packages/core-application/src/index.ts"],
+      "@cig-pos/infrastructure-db": ["packages/infrastructure-db/src/index.ts"],
+      "@cig-pos/shared-i18n": ["packages/shared-i18n/src/index.ts"]
+    }
+  },
+  "include": [
+    "packages/*/src/**/*.ts",
+    "apps/*/src/**/*.ts",
+    "tests/**/*.ts"
+  ],
+  "exclude": ["node_modules", "dist", "**/*.test.ts", "packages/*/test/**"]
+}
